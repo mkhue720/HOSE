@@ -1,0 +1,44 @@
+============================================================
+HUONG DAN SETUP - Tool Tim Ngay Chao San (Google Sheets)
+============================================================
+
+BUOC 1: Tao credentials.json tu Google Cloud Console
+─────────────────────────────────────────────────────
+1. Vao trang: https://console.cloud.google.com/
+2. Dang nhap bang tai khoan Google cua ban
+
+3. Tao Project moi (neu chua co):
+   - Nhan "Select a project" > "New Project"
+   - Dat ten: "Tool Chao San HOSE" > Create
+
+4. Bat Google Sheets API:
+   - Menu trai > "APIs & Services" > "Library"
+   - Tim "Google Sheets API" > Nhan "Enable"
+
+5. Tao OAuth2 Credentials:
+   - Menu trai > "APIs & Services" > "Credentials"
+   - Nhan "+ CREATE CREDENTIALS" > "OAuth client ID"
+   - Neu duoc yeu cau cau hinh "OAuth consent screen":
+       * User Type: External > Create
+       * App name: Tool Chao San
+       * Support email: chon email cua ban
+       * Nhan "Save and Continue" qua het cac buoc
+       * "Back to Dashboard"
+   - Quay lai tao OAuth client ID:
+       * Application type: "Desktop app"
+       * Name: "Tool Chao San"
+       * Nhan "Create"
+   - Nhan "DOWNLOAD JSON"
+   - Doi ten file thanh: credentials.json
+   - Copy vao thu muc: "tool - Copy\" (cung thu muc voi file .py)
+
+BUOC 2: Chia se Google Sheet voi tai khoan cua ban
+────────────────────────────────────────────────────
+- Khong can lam gi them! Tool se tu dong mo browser de ban
+  dang nhap Google va cap quyen truy cap Sheet.
+
+BUOC 3: Chay Tool
+──────────────────
+- Double-click vao file: run_gsheet.bat
+- Lan dau: trinh duyet se mo, ban dang nhap Google va nhan "Allow"
+- Tu lan sau: tool tu dong chay, khong can dang nhap lai
